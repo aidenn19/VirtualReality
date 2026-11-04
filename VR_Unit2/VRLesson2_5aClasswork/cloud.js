@@ -15,3 +15,7 @@ class Cloud{
   }
   //Challenge 2: Create a function fly() which increases x by dx and updates the Cloud object to that x position
 }
+fly(){
+  this.x += this.dx
+  this.obj.setAttribute("position",{x:this.y, z:this.z});
+}
